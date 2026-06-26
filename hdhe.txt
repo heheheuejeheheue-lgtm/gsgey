@@ -1,0 +1,67 @@
+local WindUI = loadstring(game:HttpGet("https://github.com/Footagesus/WindUI/releases/latest/download/main.lua"))()
+
+local Window = WindUI:CreateWindow({
+    Title = "معلومات عن سكربت",
+    Icon = "user", -- lucide icon
+    Author = "معلومات",
+    Folder = "MySuperHub",
+    
+    -- ↓ This all is Optional. You can remove it.
+    Size = UDim2.fromOffset(580, 460),
+    MinSize = Vector2.new(560, 350),
+    MaxSize = Vector2.new(850, 560),
+    ToggleKey = Enum.KeyCode.LeftShift,
+    Transparent = true,
+    Theme = "Dark",
+    Resizable = true,
+    SideBarWidth = 200,
+    BackgroundImageTransparency = 0.42,
+    HideSearchBar = true,
+    ScrollBarEnabled = false,
+    
+    -- ↓ Optional. You can remove it.
+    --[[ You can set 'rbxassetid://' or video to Background.
+        'rbxassetid://':
+            Background = "rbxassetid://", -- rbxassetid
+        Video:
+            Background = "video:YOUR-RAW-LINK-TO-VIDEO.webm", -- video 
+    --]]
+    
+    -- ↓ Optional. You can remove it.
+    User = {
+        Enabled = true,
+        Anonymous = true,
+        Callback = function()
+            print("clicked")
+        end,
+    },
+    
+})
+
+local Tab = Window:Tab({
+    Title = "معلومات عن سكربت ",
+    Icon = "bird", -- optional
+    Locked = false,
+})
+
+Tab:Paragraph({
+    Title = " معلومات عن السكربت",
+    Desc = [[
+• اسم السكربت: Ahmed333 Hub
+
+• وظيفة السكربت:
+يوفر مجموعة من الأدوات والميزات داخل اللعبة لتسهيل الاستخدام وتحسين التجربة.
+
+ملاحظه
+هذا السكربت مصمم بعناية ويحتوي على وسائل حماية، لذلك يصعب العبث به أو التعديل عليه.
+
+🚫 تحذير:
+احذروا من أي نسخة مقلدة تدّعي أنها النسخة الأصلية.
+ 
+صاحب سكربت
+Ahmed333
+
+
+أنا غير مسؤول عن أي نسخة مقلدة أو معدلة أو أي استخدام يتم خارج النسخة الأصلية من السكربت.
+    ]]
+})
